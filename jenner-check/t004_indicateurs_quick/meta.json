@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_indicateurs_quick",
+  "source_file": "Code Reporting _Solly Naba Tally Wilma_EMS FI.sas",
+  "source_blob_sha": "ed44acccaae654502ef0f149db3b1c22aa139827",
+  "source_commit": "b929749d5e141327ad88e0cd7a51350bf9db4c70",
+  "notes": "Self-contained single-file version of the monthly-indicators PROC SQL (indicateurs_mm) so it reproduces via a raw /v1/quick POST. Two sample rows for one org stand in for the merged donnees table; the calculated ratio columns are exactly as written in the original."
+}

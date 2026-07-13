@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_alertes_indices",
+  "source_file": "Code Reporting _Solly Naba Tally Wilma_EMS FI.sas",
+  "source_blob_sha": "ed44acccaae654502ef0f149db3b1c22aa139827",
+  "source_commit": "b929749d5e141327ad88e0cd7a51350bf9db4c70",
+  "notes": "Their second dashboard's alert step: merges cumul/mois_m0/mois_mm1 by numorg with RETAIN column ordering, then assigns the four quadrant indices (del/min/vis/tel) via nested if/then comparisons against the &mv_del15/&mv_minima/&mv_visites/&mv_telagt thresholds and the composite 'ind'. Sample cumul/mois_m0/mois_mm1 tables stand in for the upstream indicator selections."
+}

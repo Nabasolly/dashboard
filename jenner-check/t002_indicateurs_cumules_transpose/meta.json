@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_indicateurs_cumules_transpose",
+  "source_file": "Code Reporting _Solly Naba Tally Wilma_EMS FI.sas",
+  "source_blob_sha": "ed44acccaae654502ef0f149db3b1c22aa139827",
+  "source_commit": "b929749d5e141327ad88e0cd7a51350bf9db4c70",
+  "notes": "Their cumulative-indicators branch: the indicateurs_cc PROC SQL with sum() aggregates, a WHERE on month(ddrefenr) and GROUP BY numorg/year, followed by PROC TRANSPOSE (drop=_label_) of the result. Sample 'donnees' stands in for the merged table; columns match those referenced in the original indicateurs_cc query."
+}

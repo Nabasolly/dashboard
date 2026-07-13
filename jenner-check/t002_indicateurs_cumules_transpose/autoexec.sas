@@ -1,0 +1,21 @@
+/* cap input rows for the captured run */
+options obs=100;
+
+/* Sample stand-in for the merged "donnees" table the cumulative pipeline
+   reads. Columns match those referenced in the indicateurs_cc PROC SQL of
+   "Code Reporting _Solly Naba Tally Wilma_EMS FI.sas". */
+data donnees;
+  format DDREFENR date9.;
+  input NUMORG DDREFENR :date9. NCOUA NCOUAS NPIEAT NBVISTOT NBVIM20T
+        TELABO TELABOS TELTRAGT TELTRSVT TELABOT TELTRAG TELTRAGS TELABAG TELABAGS
+        NPIPSO9T NPIPSO1T NPIRP15T NPIRP16T NPIRA15T NPIRA16T;
+  datalines;
+101 31JAN2024 1200 300 4500 3400 2900 4200 900 3600 500 5100 3400 700 3800 800 800 200 900 100 850 150
+101 29FEB2024 1100 280 4300 3300 2750 4100 880 3500 480 4980 3300 680 3700 780 780 220 870 130 820 180
+102 31JAN2024 2200 500 8100 6100 5200 7800 1600 6900 800 9400 6600 1400 7100 1500 1500 400 1700 300 1600 400
+102 29FEB2024 2100 480 7900 5900 4950 7600 1550 6700 780 9150 6400 1350 6900 1450 1450 450 1650 350 1550 450
+;
+run;
+
+/* current reporting month, normally derived from max(DDREFENR) upstream */
+%let mv_mois_m0 = 2;
