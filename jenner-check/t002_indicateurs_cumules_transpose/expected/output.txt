@@ -1,0 +1,26 @@
+NUMORG  annee  Nombre de courriers  Nombre de pieces  Nombre de visites  Nombre d'appels aboutis  Taux appels traites  Taux appels traites agents  Minima sociaux  Delais 15 min  Visites en 20 min
+------  -----  -------------------  ----------------  -----------------  -----------------------  -------------------  --------------------------  --------------  -------------  -----------------
+   101   2024                 2880              8800               6700                    10080         0.8015873016                0.8898678414            0.79           0.86       0.8432835821
+   102   2024                 5280             16000              12000                    18550          0.818328841                0.9292035398    0.7763157895         0.8125       0.8458333333
+
+NUMORG  ANNEE          _NAME_          COL1
+------  -----  --------------  ------------
+   101   2024  nbcourriers_cc          2880
+   101   2024  nbpieces_cc             8800
+   101   2024  nbvis_cc                6700
+   101   2024  nbappabo_cc            10080
+   101   2024  txapptra_cc     0.8015873016
+   101   2024  txapptragt_cc   0.8898678414
+   101   2024  minima_cc               0.79
+   101   2024  del15_cc                0.86
+   101   2024  VIS20_cc        0.8432835821
+   102   2024  nbcourriers_cc          5280
+   102   2024  nbpieces_cc            16000
+   102   2024  nbvis_cc               12000
+   102   2024  nbappabo_cc            18550
+   102   2024  txapptra_cc      0.818328841
+   102   2024  txapptragt_cc   0.9292035398
+   102   2024  minima_cc       0.7763157895
+   102   2024  del15_cc              0.8125
+   102   2024  VIS20_cc        0.8458333333
+

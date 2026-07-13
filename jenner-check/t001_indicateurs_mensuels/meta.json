@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_indicateurs_mensuels",
+  "source_file": "Code Reporting _Solly Naba Tally Wilma_EMS FI.sas",
+  "source_blob_sha": "ed44acccaae654502ef0f149db3b1c22aa139827",
+  "source_commit": "b929749d5e141327ad88e0cd7a51350bf9db4c70",
+  "notes": "Their reporting pipeline's core: sorts the three CAF source tables, does the 3-way MERGE into 'donnees' with in= flags, then computes the monthly indicators (indicateurs_mm) via PROC SQL with all the labeled calculated ratios. Sample data stands in for the LIBNAME Data.gcsdpmm/gcaccpmm/gcacctmm tables; column shapes match the original KEEP= lists."
+}

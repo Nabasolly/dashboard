@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA donnees
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote donnees (2 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.indicateurs_mm created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=work.indicateurs_mm
+
+NOTE: PROC PRINT completed: 2 observations printed, 12 variables
